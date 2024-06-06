@@ -100,4 +100,5 @@
 
 [![My GitHub Stats](https://github-readme-stats.vercel.app/api/?username=pranitdeshpande98&count_private=true&theme=tokyonight&showicons=true)]()
 [![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=pranitdeshpande98&langs_count=5&theme=tokyonight)]()
+[![ Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pranitdeshpande98&theme=radical&hide_border=true)
 
