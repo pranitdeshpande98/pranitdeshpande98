@@ -29,20 +29,13 @@
  <!-- Github Activities -->
  ## 📈 Github Stats
  <h3>🔥 Streak Stats</h3>
- <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-     <p>
-         <img src="https://streak-stats.demolab.com?user=pranitdeshpande98&theme=monokai-metallian&mode=weekly&fire=DD2727">
-     </p>
- </a>
-
+<a
+                      href="http://www.github.com/pranitdeshpande98"><img
+                  src="https://github-readme-streak-stats.herokuapp.com/?user=pranitdeshpande98&stroke=facc15&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=facc15&currStreakLabel=0891b2&sideNums=facc15&sideLabels=facc15&dates=facc15&hide_border=true" /></a>
  <a href="https://github.com/anuraghazra/github-readme-stats">
      <img alt="Pranit Deshpande's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranitdeshpande98&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook" height="192px">
  </a>
 
-
- <a
-                      href="http://www.github.com/pranitdeshpande98"><img
-                  src="https://github-readme-streak-stats.herokuapp.com/?user=pranitdeshpande98&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a><a href="https://github.com/pranitdeshpande98" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranitdeshpande98&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
