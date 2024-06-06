@@ -44,8 +44,14 @@
      <img alt="Pranit Deshpande's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranitdeshpande98&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook" height="192px">
  </a>
 
- <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-     <img alt="Pranit Deshpande's Activity Graph" src="https://github-readme-activity-graph.cyclic.app/graph/?username=pranitdeshpande98&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true">
- </a>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=pranitdeshpande98&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=pranitdeshpande98&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 
