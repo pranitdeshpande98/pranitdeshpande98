@@ -98,9 +98,14 @@
 </p>
 
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=pranitdeshpande98)](https://github.com/anuraghazra/readme-components)
-[![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=pranitdeshpande98&langs_count=5&theme=tokyonight)]()
-[![ Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pranitdeshpande98&theme=radical&hide_border=true)
-[![Github Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=pranitdeshpande98&theme=dark)
+ <!-- Github Activities -->
+ ## 📈 Github Stats
+ <h3>🔥 Streak Stats</h3>
+ <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+     <p>
+         <img src="https://streak-stats.demolab.com?user=pranitdeshpande98&theme=monokai-metallian&mode=weekly&fire=DD2727">
+     </p>
+ </a>
+
 
 
