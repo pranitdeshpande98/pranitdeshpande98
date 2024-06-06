@@ -31,7 +31,7 @@
  <h3>🔥 Streak Stats</h3>
 <a
                       href="http://www.github.com/pranitdeshpande98"><img
-                  src="https://github-readme-streak-stats.herokuapp.com/?user=pranitdeshpande98&stroke=facc15&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=facc15&currStreakLabel=0891b2&sideNums=facc15&sideLabels=facc15&dates=facc15&hide_border=true" /></a>
+                  src="https://github-readme-streak-stats.herokuapp.com/?user=pranitdeshpande98&stroke=facc15&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=facc15&currStreakLabel=0891b2&sideNums=facc15&sideLabels=facc15&private=true&dates=facc15&hide_border=true" /></a>
  <a href="https://github.com/anuraghazra/github-readme-stats">
      <img alt="Pranit Deshpande's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranitdeshpande98&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook" height="192px">
  </a>
