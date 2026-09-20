@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pranit Deshpande</h1>
-<h3 align="center">A passionate developer looking for full-time opportunities in the US</h3>
+<h3 align="center">Full-stack engineer — Python, React, distributed systems. MS CS, UMBC. Currently building GenAI systems for enterprise operations</h3>
 <img align="right" alt="Coding" width="400" src="https://static.wixstatic.com/media/bbe642_62414e50bef34ce28db1afabf55f17ec~mv2.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pranitdeshpande98&label=Profile%20views&color=0e75b6&style=flat" alt="pranitdeshpande98" /> </p>
 
